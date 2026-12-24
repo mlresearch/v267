@@ -12,7 +12,7 @@ abstract: Achieving seamless coordination between AI agents and humans is crucia
   dataset that serve as robust, cheap, and reproducible human-like evaluation partners
   in AH2AC2. To encourage the development of data-efficient methods, we open-source
   a dataset of 3,079 games, deliberately limiting the amount of available human gameplay
-  data. We present baseline results for both two- and three- player Hanabi scenarios.
+  data. We present baseline results for both two- and three-player Hanabi scenarios.
   To ensure fair evaluation, we host the proxy agents through a controlled evaluation
   system rather than releasing them publicly. The code is available at https://github.com/FLAIROx/ah2ac2.
 software: https://github.com/FLAIROx/ah2ac2
