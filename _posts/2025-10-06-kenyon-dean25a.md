@@ -52,7 +52,7 @@ author:
   family: Bendidi
 - given: Safiye
   family: Celik
-- given: Juan Sebastián Rodrı́guez
+- given: Juan Sebastián Rodríguez
   family: Vera
 - given: Marta
   family: Fay
