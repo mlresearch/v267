@@ -11,7 +11,7 @@ abstract: We contribute the first provable guarantees of global convergence to N
   consistency, and the complexity of the infinite horizon. Our results follow a two-step
   approach. First, leveraging properties of hidden-convex–hidden-concave functions,
   we show that a simple nonconvex regularization transforms the min-max optimization
-  problem into a nonconvex–proximal Polyak-{Ł}ojasiewicz (NC-pPL) objective. Crucially,
+  problem into a nonconvex–proximal Polyak-Łojasiewicz (NC-pPL) objective. Crucially,
   this regularization can stabilize the iterates of independent policy gradient methods
   and ultimately lead them to converge to equilibria. Second, building on this reduction,
   we address the general constrained min-max problems under NC-pPL and two-sided pPL
